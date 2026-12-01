@@ -9,12 +9,15 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Sumador de dos numeros de 3 bits implementado como un ripple carry adder con tres sumadores completos.
+El numero A entra por ui[2:0], el numero B por uio[2:0], y el resultado A+B (0 a 14) sale por uo[3:0],
+donde uo[3] es el acarreo de salida.
 
 ## How to test
 
-Explain how to use your project
+Coloca un valor de 0 a 7 en ui[2:0] (A) y otro en uio[2:0] (B). Lee el resultado en uo[3:0].
+Ejemplo: A = 5 (101), B = 6 (110) -> uo[3:0] = 1011 (11).
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Ninguno. Se pueden usar los interruptores DIP y LEDs de la tarjeta de Tiny Tapeout.
